@@ -1,0 +1,45 @@
+# Decisions
+
+> **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
+> **Última actualización:** 2026-12-18
+
+## 2026-12-18: 2 aprobaciones para fusionar en `main`
+- **Decisión:** la protección de `main` exige 2 aprobaciones por PR. Primera revisión según la rotación; segunda, el líder. Los PR del líder los aprueban 2 devs.
+- **Motivo:** más control de calidad y de coherencia visual; con 4 personas siempre hay 3 revisores posibles.
+- **Estado:** aceptada.
+
+## 2026-12-18: Tailwind v3 por CDN (no v4)
+- **Decisión:** todas las páginas cargan `https://cdn.tailwindcss.com` (v3) con el bloque `tailwind.config` de `DESIGN.md`. Se quita el `<script>` de `@tailwindcss/browser@4` que trae la plantilla `html-hello`.
+- **Motivo:** el enunciado (fuente de verdad) usa el CDN v3 y `tailwind.config`; en v4 ese bloque no tiene efecto (se configura con `@theme` en CSS), así que `brandDark`, `brandAccent` y `brandBg` no existirían.
+- **Alternativa considerada:** v4 con `<style type="text/tailwindcss">@theme { --color-brandDark: ... }</style>`. Descartada para no contradecir el enunciado.
+- **Estado:** aceptada.
+
+## 2026-12-18: HTML en la raíz, `server.py` intacto
+- **Decisión:** las 5 páginas van en la raíz, junto a `server.py` de la plantilla (sirve archivos desde `./`). `server.py` no se modifica.
+- **Motivo:** confirmado al revisar `html-hello`.
+- **Estado:** aceptada.
+
+## 2026-12-18: Equipo de 4 en lugar de 2
+- **Decisión:** el reparto del enunciado (2 devs) se divide entre 4: líder (base + index), Dev 2 (catalog), Dev 3 (product + cart), Dev 4 (checkout).
+- **Motivo:** el equipo tiene 4 personas; checkout queda solo por ser la página más larga.
+- **Estado:** aceptada.
+
+## 2026-12-18: Componentes base primero
+- **Decisión:** `feature/base-components` se fusiona en `main` antes de que nadie cree su rama de página.
+- **Motivo:** evitar navbars distintos y conflictos de merge.
+- **Estado:** aceptada.
+
+## 2026-12-18: Carpeta `components/` de referencia
+- **Decisión:** los componentes aprobados viven en `components/*.html` y se copian idénticos a cada página.
+- **Motivo:** sin JS no se pueden incluir parciales; una copia de referencia permite comprobar que todas las páginas son iguales.
+- **Estado:** aceptada.
+
+## 2026-12-18: Interacciones solo visuales
+- **Decisión:** filtros, tallas, cantidades y pasos del checkout son HTML estático. El menú móvil usa `<details>`. El checkout usa validación nativa de HTML (`required`, `pattern`).
+- **Motivo:** el enunciado prohíbe JavaScript.
+- **Estado:** aceptada.
+
+## 2026-12-18: Marca, idioma y moneda
+- **Decisión:** nombre provisional "Atelier Sable"; sitio en español; precios en EUR; IVA del 20 % en el carrito.
+- **Motivo:** el enunciado describe una marca francesa sin nombre. El nombre se cambia en `DESIGN.md` y en `components/`.
+- **Estado:** aceptada (provisional el nombre).
