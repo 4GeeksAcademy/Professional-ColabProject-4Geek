@@ -1,7 +1,13 @@
 # Decisions
 
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
-> **Última actualización:** 2026-12-18
+> **Última actualización:** 2026-12-25
+
+## 2026-12-25: Mejoras propuestas por Isaac en la revisión del PR de contexto
+- **Decisión:** se aceptan, adaptadas al prototipo sin JS: buscador en la navbar (formulario que lleva a `catalog.html`), menú de usuario como sesión de demostración (solo enlaces a páginas que ya existen) y footer con categorías y enlaces legales (`href="#"`). Schema.org y PageSpeed ≥ 80 quedan como mejoras opcionales al final (ver `progress.md`).
+- **Motivo:** no están en el enunciado, pero cuestan poco y hacen la tienda más realista. Schema.org obliga a una excepción a la regla "sin JS" y el CDN de Tailwind puede bajar la nota de PageSpeed en móvil; no deben bloquear la entrega.
+- **Alternativas consideradas:** menú de usuario con página `login.html` (descartada: más páginas que construir y revisar); selector de idioma (descartado: solo decorativo).
+- **Estado:** aceptada.
 
 ## 2026-12-18: 2 aprobaciones para fusionar en `main`
 - **Decisión:** la protección de `main` exige 2 aprobaciones por PR. Primera revisión según la rotación; segunda, el líder. Los PR del líder los aprueban 2 devs.

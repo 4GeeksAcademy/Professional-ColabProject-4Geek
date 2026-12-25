@@ -1,7 +1,7 @@
 # Componentes compartidos
 
 > **Resumen:** Spec de los 3 componentes que se diseñan en equipo y se copian idénticos a todas las páginas, más los elementos reutilizables menores. Sin JS: el "contenido variable" de cada componente se llama *slot*.
-> **Última actualización:** 2026-12-18 · **Relacionado:** [DESIGN.md](../DESIGN.md), [README](README.md)
+> **Última actualización:** 2026-12-25 · **Relacionado:** [DESIGN.md](../DESIGN.md), [README](README.md)
 > **Dueño:** líder · **Rama:** `feature/base-components` · **Archivo de referencia:** `components/<nombre>.html`
 
 ---
@@ -14,36 +14,59 @@
 |---|---|---|---|
 | Logo | texto en `<a href="index.html">` | sí | "Atelier Sable", `text-brandDark font-bold text-xl` |
 | Enlaces | `<a>` | sí | Inicio → `index.html`, Catálogo → `catalog.html` |
+| Buscador | `<form action="catalog.html" method="get" role="search">` | sí | `<label for="q" class="sr-only">Buscar</label>` + `<input id="q" name="q" type="search" placeholder="Buscar prendas…">` con la clase de campo de `DESIGN.md` + botón `type="submit"` con texto `sr-only` "Buscar" |
 | Carrito | `<a href="cart.html">` | sí | Texto "Carrito" + insignia `bg-brandAccent text-white` con el número `3` |
-| Menú móvil | `<details>` / `<summary>` | sí | Por debajo de `md`, los enlaces se muestran dentro de un `<details>` con `<summary>` "Menú" |
+| Menú de usuario (demo) | `<details class="relative">` / `<summary>` | sí | Ver tabla "Menú de usuario" |
+| Menú móvil | `<details>` / `<summary>` | sí | Por debajo de `md`, enlaces, buscador y "Mi cuenta" van dentro de un `<details>` con `<summary>` "Menú" |
+
+**Menú de usuario (sesión de demostración)**
+| Parte | Detalle |
+|---|---|
+| Disparador | `<summary>` con círculo `w-8 h-8 rounded-full bg-brandDark text-white text-sm` con las iniciales "CM" + texto "Hola, Camille" (`hidden lg:inline`) |
+| Panel | `absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10` |
+| Opciones | Mi carrito (3) → `cart.html` · Finalizar compra → `checkout.html` · Ver catálogo → `catalog.html` |
+| Cerrar sesión | Separador `border-t border-stone-200` + `<span aria-disabled="true" class="text-stone-400 cursor-not-allowed">Cerrar sesión</span>` con etiqueta pequeña "Demo" |
+| Móvil | Dentro del menú "Menú", sección "Mi cuenta" con las mismas opciones |
+
+Escritorio, de izquierda a derecha:
+
+```text
+Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hola, Camille ▾
+```
 
 **Variantes de estado**
 | Estado | Se ve |
 |---|---|
-| Escritorio (`md` o más) | Logo a la izquierda, enlaces y carrito a la derecha en una fila |
-| Móvil (menos de `md`) | Logo y `<summary>` "Menú"; al abrirlo, enlaces en columna |
+| Escritorio (`md` o más) | Logo a la izquierda; enlaces, buscador, carrito y menú de usuario en una fila |
+| Móvil (menos de `md`) | Logo, avatar "CM" y `<summary>` "Menú"; al abrir "Menú": enlaces, buscador y "Mi cuenta" en columna |
 | Página actual | Su enlace con `text-brandAccent font-semibold` y `aria-current="page"` (única diferencia permitida entre páginas) |
 
 **Edge cases**
-- A 320 px de ancho el logo y "Menú" caben en una fila sin cortarse.
+- A 320 px de ancho el logo, el avatar y "Menú" caben en una fila sin cortarse.
 - La insignia del carrito no tapa el texto "Carrito" en ningún ancho.
+- El panel del menú de usuario no se cierra al pulsar fuera (sin JS no se puede); se cierra pulsando otra vez el avatar. Se acepta.
+- El panel abierto queda por encima del contenido (`z-10`) y no tapa el buscador.
+- El buscador de escritorio y el del menú móvil usan `id` distintos (`q` y `q-movil`) para no repetir `id` en la página.
+- Buscar envía a `catalog.html?q=<texto>`; la cuadrícula no cambia (ver `catalog.md`).
 
 ---
 
 ## 2. Footer (`components/footer.html`)
 
-**Estructura:** `<footer>` con `bg-brandDark text-white`, 3 columnas en `md` y 1 en móvil.
+**Estructura:** `<footer>` con `bg-brandDark text-white`, 4 columnas en `md` y 1 en móvil, y una fila legal debajo separada por `border-t border-slate-700`.
 
 | Slot | Tipo | Requerido | Contenido |
 |---|---|---|---|
 | Marca | texto | sí | "Atelier Sable" + una frase: "Ropa francesa hecha para durar." |
+| Categorías | lista de `<a>` | sí | Abrigos, Camisas, Pantalones, Vestidos, Accesorios → todos a `catalog.html` |
 | Navegación | lista de `<a>` | sí | Inicio, Catálogo, Carrito (mismas rutas que el navbar) |
 | Contacto | texto | sí | Correo `contacto@ateliersable.example` y "París, Francia" |
-| Legal | texto | sí | "© 2026 Atelier Sable. Proyecto educativo." en `text-sm text-stone-300` |
+| Fila legal | texto + `<a href="#">` | sí | "© 2026 Atelier Sable. Proyecto educativo." + enlaces Aviso legal · Privacidad · Cookies, todo en `text-sm text-stone-300` |
 
 **Edge cases**
-- En móvil, las columnas se apilan sin márgenes laterales desiguales.
+- En móvil, las columnas se apilan sin márgenes laterales desiguales y la fila legal pasa a dos líneas.
 - El correo largo hace salto de línea (`break-all`) y no genera scroll horizontal.
+- Los enlaces legales usan `href="#"`: no existen esas páginas y quedan fuera de alcance.
 
 ---
 
