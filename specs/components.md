@@ -1,7 +1,7 @@
 # Componentes compartidos
 
 > **Resumen:** Spec de los 3 componentes que se diseñan en equipo y se copian idénticos a todas las páginas, más los elementos reutilizables menores. Sin JS: el "contenido variable" de cada componente se llama *slot*.
-> **Última actualización:** 2026-12-25 · **Relacionado:** [DESIGN.md](../DESIGN.md), [README](README.md)
+> **Última actualización:** 2026-12-25 · **Relacionado:** [DESIGN.md](../DESIGN.md), [README](README.md), [BRIEF.md](../BRIEF.md)
 > **Dueño:** líder · **Rama:** `feature/base-components` · **Archivo de referencia:** `components/<nombre>.html`
 
 ---
@@ -53,20 +53,21 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 
 ## 2. Footer (`components/footer.html`)
 
-**Estructura:** `<footer>` con `bg-brandDark text-white`, 4 columnas en `md` y 1 en móvil, y una fila legal debajo separada por `border-t border-slate-700`.
+**Estructura:** `<footer>` con `bg-brandDark text-white`: 5 columnas en `lg`, 2 en `md` (tablet) y 1 en móvil, y la fila de copyright debajo separada por `border-t border-slate-700`.
 
 | Slot | Tipo | Requerido | Contenido |
 |---|---|---|---|
 | Marca | texto | sí | "Atelier Sable" + una frase: "Ropa francesa hecha para durar." |
-| Categorías | lista de `<a>` | sí | Abrigos, Camisas, Pantalones, Vestidos, Accesorios → todos a `catalog.html` |
+| Categorías | lista de `<a>` | sí | Calzado, Camisas, Pantalones, Accesorios, Abrigos → todos a `catalog.html` |
 | Navegación | lista de `<a>` | sí | Inicio, Catálogo, Carrito (mismas rutas que el navbar) |
 | Contacto | texto | sí | Correo `contacto@ateliersable.example` y "París, Francia" |
-| Fila legal | texto + `<a href="#">` | sí | "© 2026 Atelier Sable. Proyecto educativo." + enlaces Aviso legal · Privacidad · Cookies, todo en `text-sm text-stone-300` |
+| Legal | lista de `<a href="#">` | sí | Términos y condiciones · Política de privacidad · Sobre la marca |
+| Copyright | texto | sí | "© 2026 Atelier Sable. Proyecto educativo." en `text-sm text-stone-300`, en una fila debajo de las columnas |
 
 **Edge cases**
-- En móvil, las columnas se apilan sin márgenes laterales desiguales y la fila legal pasa a dos líneas.
+- En móvil, las columnas se apilan sin márgenes laterales desiguales; en tablet quedan en 2 columnas.
 - El correo largo hace salto de línea (`break-all`) y no genera scroll horizontal.
-- Los enlaces legales usan `href="#"`: no existen esas páginas y quedan fuera de alcance.
+- Los enlaces legales usan `href="#"`: esas páginas no forman parte de las 5 vistas y quedan fuera de alcance.
 
 ---
 
@@ -76,7 +77,7 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 
 | Slot | Tipo | Requerido | Contenido / regla |
 |---|---|---|---|
-| Imagen | `<img>` | sí | `https://placehold.co/400x500`, `alt` = nombre del producto, `w-full aspect-[4/5] object-cover rounded-md` |
+| Imagen | `<img>` | sí | `https://placehold.co/400x500`, `alt` = nombre del producto, `width="400" height="500"`, `loading="lazy"`, `w-full aspect-[4/5] object-cover rounded-md` |
 | Etiqueta | `<span>` | no | "Oferta" o "Nuevo" con la clase de etiqueta de `DESIGN.md` |
 | Nombre | `<h3>` | sí | `text-brandDark font-semibold`, máximo 2 líneas (`line-clamp-2`) |
 | Precio | `<p>` | sí | `49,90 €`, `text-slate-700` |
@@ -101,6 +102,7 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 | Botón primario | ver `DESIGN.md` §3 | Hero, producto, carrito, checkout |
 | Botón secundario | ver `DESIGN.md` §3 | Hero, carrito ("Seguir comprando") |
 | Selector de talla | `<label>` con `<input type="radio" class="sr-only peer">` y caja `border border-stone-200 px-3 py-2 rounded-md peer-checked:bg-brandDark peer-checked:text-white` | Catálogo, producto |
+| Selector de cantidad | `<label for>` + `<input type="number" min="1" max="10" value="1">` con la clase de campo, `w-20` | Producto, carrito |
 | Campo de formulario | ver `DESIGN.md` §3 | Checkout |
 
 Los selectores de talla con `peer-checked` funcionan con CSS, sin JS.
@@ -109,3 +111,5 @@ Los selectores de talla con `peer-checked` funcionan con CSS, sin JS.
 - [ ] Los 3 archivos existen en `components/` y el equipo los aprobó en el PR de `feature/base-components`.
 - [ ] Las 5 páginas tienen navbar y footer idénticos a `components/`, salvo el `aria-current` del navbar.
 - [ ] No hay ninguna clase de color fuera de los tokens de `DESIGN.md`.
+- [ ] Navbar y footer probados a 375, 768 y 1280 px.
+- [ ] Footer con las 3 secciones de `BRIEF.md`: Categorías, Legal y Contacto.

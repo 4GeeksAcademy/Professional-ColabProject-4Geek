@@ -6,13 +6,24 @@
 ## Producto
 - Tienda de ropa ficticia (nombre provisional: **Atelier Sable**). Sin backend ni pagos reales: es un prototipo visual.
 
+## Requisitos del cliente (de `BRIEF.md`)
+- SEO sólido: estructura semántica, contenido indexable, buenas prácticas.
+- Diseño moderno y consistente.
+- Totalmente responsive: móvil, tablet y escritorio.
+
 ## Objetivos de aprendizaje
 - Estructurar una web real con HTML semántico y Tailwind CSS.
 - Trabajar en equipo con Git: ramas, PR y revisiones cruzadas.
 - Usar la IA como asistente con reglas comunes, sin perder coherencia visual.
 
 ## Entregables
-5 páginas enlazadas entre sí: `index.html`, `catalog.html`, `product.html`, `cart.html`, `checkout.html`. Detalle en [specs/](../specs/README.md).
+- 5 páginas enlazadas entre sí: `index.html`, `catalog.html`, `product.html`, `cart.html`, `checkout.html`. Detalle en [specs/](../specs/README.md).
+- Estilos compartidos: `css/styles.css` (Tailwind compilado).
+- Datos estructurados Schema.org en index, catalog y product.
+- URL pública (GitHub Pages) con PageSpeed Insights ≥ 80 (ideal ≥ 90) y captura `pagespeed-result.png` en el repo.
+
+## Criterios de evaluación
+HTML semántico · Tailwind (responsive, sin otros frameworks) · layout y componentes reutilizados · responsive sin scroll horizontal · Schema.org · flujo Git (ramas, PR, commits) · PageSpeed ≥ 80. Detalle en [BRIEF.md](../BRIEF.md).
 
 ## Equipo y reparto
 | Persona | Rol | Rama(s) | Páginas |

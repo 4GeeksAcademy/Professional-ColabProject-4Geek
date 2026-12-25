@@ -3,6 +3,22 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2026-12-25
 
+## 2026-12-25: `BRIEF.md` (README oficial de 4Geeks) como fuente de verdad
+- **Decisión:** el README oficial del proyecto se guarda en `BRIEF.md` y pasa a ser la fuente de verdad inmutable. El enunciado 09 queda como referencia secundaria.
+- **Consecuencias:** categorías del footer y del catálogo alineadas (Calzado, Camisas, Pantalones, Accesorios; Abrigos como extra), legales (Términos y condiciones, Política de privacidad, Sobre la marca), selector de cantidad en producto, botón "Comprar" en el carrito, `lang` y `meta description` en todas las páginas, pruebas a 375, 768 y 1280 px.
+- **Estado:** aceptada.
+
+## 2026-12-25: Schema.org y PageSpeed ≥ 80 obligatorios
+- **Decisión:** son criterios de evaluación de `BRIEF.md`. Schema.org en JSON-LD en index (`Organization` + `WebSite`), catalog (`ItemList`) y product (`Product` + `Offer` + `BreadcrumbList`); el bloque `<script type="application/ld+json">` es la única excepción a "sin JS". PageSpeed ≥ 80 (ideal ≥ 90) en la URL pública, con `pagespeed-result.png` en el repo.
+- **Reemplaza:** la parte de "mejoras opcionales" de la decisión de las propuestas de Isaac.
+- **Estado:** aceptada.
+
+## 2026-12-25: Tailwind por CDN en desarrollo, compilado en la entrega
+- **Decisión:** las ramas de página usan el CDN v3 con la config de `DESIGN.md`. Al final, el líder abre `perf/tailwind-build`: compila `css/styles.css` con Tailwind CLI, lo enlaza en las 5 páginas, publica en GitHub Pages y mide PageSpeed.
+- **Motivo:** `BRIEF.md` pide estilos compartidos y PageSpeed ≥ 80; el CDN compila en el navegador con JavaScript y baja la nota. Compilar solo al final evita conflictos de merge con un CSS generado en cada rama.
+- **Reemplaza en parte:** "Tailwind v3 por CDN (no v4)" (sigue valiendo v3 y la config; cambia la entrega).
+- **Estado:** aceptada.
+
 ## 2026-12-25: Equipo activo de 3 mientras Andry está ausente
 - **Decisión:** cada PR lo aprueban las otras 2 personas activas (Alberto, Isaac, Jesus); se mantienen 2 aprobaciones obligatorias sin bypass. `checkout.html` sigue asignado a Andry; si no vuelve, lo hace Alberto.
 - **Motivo:** Andry no responde. Con 3 personas, 2 aprobaciones equivalen a que revisen todos los demás.
@@ -10,10 +26,10 @@
 - **Estado:** aceptada.
 
 ## 2026-12-25: Mejoras propuestas por Isaac en la revisión del PR de contexto
-- **Decisión:** se aceptan, adaptadas al prototipo sin JS: buscador en la navbar (formulario que lleva a `catalog.html`), menú de usuario como sesión de demostración (solo enlaces a páginas que ya existen) y footer con categorías y enlaces legales (`href="#"`). Schema.org y PageSpeed ≥ 80 quedan como mejoras opcionales al final (ver `progress.md`).
+- **Decisión:** se aceptan, adaptadas al prototipo sin JS: buscador en la navbar (formulario que lleva a `catalog.html`), menú de usuario como sesión de demostración (solo enlaces a páginas que ya existen) y footer con categorías y enlaces legales (`href="#"`). Schema.org y PageSpeed ≥ 80 quedaban como opcionales; ahora son obligatorios (ver la decisión de arriba).
 - **Motivo:** no están en el enunciado, pero cuestan poco y hacen la tienda más realista. Schema.org obliga a una excepción a la regla "sin JS" y el CDN de Tailwind puede bajar la nota de PageSpeed en móvil; no deben bloquear la entrega.
 - **Alternativas consideradas:** menú de usuario con página `login.html` (descartada: más páginas que construir y revisar); selector de idioma (descartado: solo decorativo).
-- **Estado:** aceptada.
+- **Estado:** aceptada; la parte de opcionales, reemplazada.
 
 ## 2026-12-18: 2 aprobaciones para fusionar en `main`
 - **Decisión:** la protección de `main` exige 2 aprobaciones por PR. Primera revisión según la rotación; segunda, el líder. Los PR del líder los aprueban 2 devs.
@@ -24,7 +40,7 @@
 - **Decisión:** todas las páginas cargan `https://cdn.tailwindcss.com` (v3) con el bloque `tailwind.config` de `DESIGN.md`. Se quita el `<script>` de `@tailwindcss/browser@4` que trae la plantilla `html-hello`.
 - **Motivo:** el enunciado (fuente de verdad) usa el CDN v3 y `tailwind.config`; en v4 ese bloque no tiene efecto (se configura con `@theme` en CSS), así que `brandDark`, `brandAccent` y `brandBg` no existirían.
 - **Alternativa considerada:** v4 con `<style type="text/tailwindcss">@theme { --color-brandDark: ... }</style>`. Descartada para no contradecir el enunciado.
-- **Estado:** aceptada.
+- **Estado:** aceptada; la entrega cambia a CSS compilado (ver 2026-12-25).
 
 ## 2026-12-18: HTML en la raíz, `server.py` intacto
 - **Decisión:** las 5 páginas van en la raíz, junto a `server.py` de la plantilla (sirve archivos desde `./`). `server.py` no se modifica.
@@ -47,7 +63,7 @@
 - **Estado:** aceptada.
 
 ## 2026-12-18: Interacciones solo visuales
-- **Decisión:** filtros, tallas, cantidades y pasos del checkout son HTML estático. El menú móvil usa `<details>`. El checkout usa validación nativa de HTML (`required`, `pattern`).
+- **Decisión:** filtros, buscador, tallas, cantidades y pasos del checkout son HTML estático. El menú móvil usa `<details>`. El checkout usa validación nativa de HTML (`required`, `pattern`).
 - **Motivo:** el enunciado prohíbe JavaScript.
 - **Estado:** aceptada.
 

@@ -1,7 +1,11 @@
 # Spec: `checkout.html` (Pago)
 
 > **Dueño:** Dev 4 · **Rama:** `feature/checkout` · **Depende de:** componentes base en `main`
-> **Última actualización:** 2026-12-18
+> **Última actualización:** 2026-12-25
+
+## Head
+- `<title>`: `Finalizar compra | Atelier Sable`
+- `<meta name="description">`: "Finaliza tu compra en Atelier Sable en 3 pasos: datos personales, dirección de envío y pago con tarjeta."
 
 ## Estructura
 1. **Navbar** (componente), ningún enlace activo.
@@ -42,10 +46,11 @@
 ## Edge cases
 1. **Campo vacío o con formato incorrecto:** el navegador bloquea el envío y muestra su mensaje nativo. Además, el campo lleva `[&:user-invalid]:border-red-500` (token de error de `DESIGN.md`), así que se marca en rojo solo después de que el usuario lo toca, no al cargar la página.
 2. **Envío correcto:** `action="#"` recarga la página. No hay página de confirmación; queda fuera de alcance.
-3. **Móvil:** el indicador de pasos muestra solo los números (las etiquetas se ocultan con `hidden sm:inline`) y el resumen del pedido pasa debajo del formulario.
+3. **Móvil:** el indicador de pasos muestra solo los números (las etiquetas se ocultan con `hidden sm:inline`). **Móvil y tablet:** el resumen del pedido pasa debajo del formulario; a partir de `lg`, al lado.
 
 ## Criterios de aceptación
 - [ ] 3 pasos claramente numerados, en orden: datos personales, envío, pago.
 - [ ] Cada input tiene su `<label for>` y el tipo y la validación de las tablas.
 - [ ] Los totales coinciden con `cart.md`.
 - [ ] Sin JavaScript.
+- [ ] `title` y `meta description` de esta spec; probado a 375, 768 y 1280 px.
