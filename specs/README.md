@@ -19,7 +19,7 @@ index.html ──"Ver catálogo"──▶ catalog.html ──tarjeta──▶ pr
 | [catalog.md](catalog.md) | Dev 2 | `feature/catalog` | Navbar, footer, tarjeta ×20, tallas | `ItemList` | Filtros solo visuales; llegar desde el buscador |
 | [product.md](product.md) | Dev 3 | `feature/product-cart` | Navbar, footer, tallas, cantidad | `Product` + `Offer` + `BreadcrumbList` | Talla agotada; columnas en móvil |
 | [cart.md](cart.md) | Dev 3 | `feature/product-cart` | Navbar, footer, cantidad | — | Cantidades sin recálculo; carrito vacío documentado |
-| [checkout.md](checkout.md) | Dev 4 | `feature/checkout` | Navbar, footer, campos | — | Validación nativa; pasos en móvil |
+| [checkout.md](checkout.md) | Líder | `feature/checkout` | Navbar, footer, campos | — | Validación nativa; pasos en móvil |
 
 Nombres de cada rol: `memory-bank/projectbrief.md`.
 

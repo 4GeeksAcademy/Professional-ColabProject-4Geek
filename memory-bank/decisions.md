@@ -1,7 +1,15 @@
 # Decisions
 
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
-> **Última actualización:** 2026-12-25
+> **Última actualización:** 2027-01-01
+
+## 2027-01-01: `checkout.html` pasa a Alberto
+- **Decisión:** Andry sigue ausente; Alberto construye `checkout.html` en `feature/checkout`. Las revisiones siguen entre los 3 activos.
+- **Estado:** aceptada.
+
+## 2027-01-01: Página de vista previa de componentes
+- **Decisión:** `components/preview.html` muestra navbar, footer y tarjeta (normal, oferta y nuevo) con el `<head>` de `DESIGN.md`. Sirve para revisar el PR de componentes y para las pruebas de compatibilidad; no es una de las 5 vistas ni se enlaza desde el sitio.
+- **Estado:** aceptada.
 
 ## 2026-12-25: `BRIEF.md` (README oficial de 4Geeks) como fuente de verdad
 - **Decisión:** el README oficial del proyecto se guarda en `BRIEF.md` y pasa a ser la fuente de verdad inmutable. El enunciado 09 queda como referencia secundaria.

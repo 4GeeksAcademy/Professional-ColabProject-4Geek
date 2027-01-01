@@ -1,6 +1,6 @@
 # Spec: `checkout.html` (Pago)
 
-> **Dueño:** Dev 4 · **Rama:** `feature/checkout` · **Depende de:** componentes base en `main`
+> **Dueño:** líder (reasignado desde Dev 4) · **Rama:** `feature/checkout` · **Depende de:** componentes base en `main`
 > **Última actualización:** 2026-12-25
 
 ## Head

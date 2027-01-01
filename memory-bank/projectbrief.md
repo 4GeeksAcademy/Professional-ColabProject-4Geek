@@ -28,10 +28,10 @@ HTML semántico · Tailwind (responsive, sin otros frameworks) · layout y compo
 ## Equipo y reparto
 | Persona | Rol | Rama(s) | Páginas |
 |---|---|---|---|
-| Alberto (@alberto-reichert) | Líder | `feature/base-components`, `feature/index` | Componentes base, `index.html` |
+| Alberto (@alberto-reichert) | Líder | `feature/base-components`, `feature/index`, `feature/checkout` | Componentes base, `index.html`, `checkout.html` |
 | Isaac (@zak7705) | Dev | `feature/catalog` | `catalog.html` |
 | Jesus (@jdavidquijada2006-cmd) | Dev | `feature/product-cart` | `product.html`, `cart.html` |
-| Andry (@AndrySosa) | Dev (ausente) | `feature/checkout` | `checkout.html`; si no vuelve, lo hace Alberto |
+| Andry (@AndrySosa) | Dev (ausente) | — | Sin asignación; `checkout.html` pasó a Alberto |
 
 ## Revisión cruzada (2 aprobaciones por PR)
 Mientras Andry esté ausente, cada PR lo aprueban **las otras 2 personas activas**:
