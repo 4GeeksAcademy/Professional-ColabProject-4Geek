@@ -19,24 +19,24 @@
    |---|---|---|
    | Nombre | `text` | `required`, `autocomplete="given-name"` |
    | Apellidos | `text` | `required`, `autocomplete="family-name"` |
-   | Correo | `email` | `required` |
-   | Teléfono | `tel` | `required`, `pattern="[0-9 +]{9,15}"` |
+   | Correo | `email` | `required`, `autocomplete="email"` |
+   | Teléfono | `tel` | `required`, `pattern="[0-9 +]{9,15}"`, `autocomplete="tel"` |
 
    **Paso 2 · Dirección de envío** (`<fieldset id="paso-2">`)
    | Campo | Input | Validación nativa |
    |---|---|---|
    | Dirección | `text` | `required`, `autocomplete="street-address"` |
-   | Ciudad | `text` | `required` |
-   | Código postal | `text` | `required`, `pattern="[0-9]{5}"`, `inputmode="numeric"` |
-   | País | `<select>` | Francia (preseleccionado), España, Bélgica, México |
+   | Ciudad | `text` | `required`, `autocomplete="address-level2"` |
+   | Código postal | `text` | `required`, `pattern="[0-9]{5}"`, `inputmode="numeric"`, `autocomplete="postal-code"` |
+   | País | `<select>` | Francia (preseleccionado), España, Bélgica, México; `autocomplete="country-name"` |
 
    **Paso 3 · Pago con tarjeta** (`<fieldset id="paso-3">`)
    | Campo | Input | Validación nativa |
    |---|---|---|
    | Titular | `text` | `required`, `autocomplete="cc-name"` |
    | Número de tarjeta | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9 ]{13,19}"`, `autocomplete="cc-number"` |
-   | Caducidad | `text` | `required`, `placeholder="MM/AA"`, `pattern="(0[1-9]|1[0-2])/[0-9]{2}"` |
-   | CVC | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9]{3,4}"` |
+   | Caducidad | `text` | `required`, `placeholder="MM/AA"`, `pattern="(0[1-9]|1[0-2])/[0-9]{2}"`, `autocomplete="cc-exp"` |
+   | CVC | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9]{3,4}"`, `autocomplete="cc-csc"` |
 
    Debajo, una nota en `text-sm text-stone-500`: "Prototipo educativo: no introduzcas datos reales." Al final, botón primario "Pagar 343,80 €" (`type="submit"`).
 

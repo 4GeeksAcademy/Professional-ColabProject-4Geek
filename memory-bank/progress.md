@@ -19,6 +19,7 @@
 7. Limpieza: quitar el archivo de prueba `hola` de `main` en un PR `chore`.
 
 ## Historial
+- 2027-01-01: checkout.html implementado en `feature/checkout`; formulario de 3 pasos, resumen del carrito y autocomplete documentados en la spec.
 - 2027-01-01: ajustes de Isaac en PR #3 (tarjeta clicable completa, nombre accesible del menú de usuario, contraste del placeholder).
 - 2027-01-01: la protección de `main` pasa a 1 aprobación; PR #3 (componentes base) abierto.
 - 2027-01-01: PR #2 de contexto fusionado; `checkout.html` reasignado a Alberto.

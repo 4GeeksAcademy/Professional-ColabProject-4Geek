@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar compra | Atelier Sable</title>
+<meta name="description" content="Finaliza tu compra en Atelier Sable en 3 pasos: datos personales, dirección de envío y pago con tarjeta.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brandDark: '#0f172a',
+          brandAccent: '#b45309',
+          brandBg: '#fafaf9'
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-brandBg font-sans text-slate-700">
+  <header class="bg-white border-b border-stone-200">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3" aria-label="Navegación principal">
+      <a href="index.html" class="text-brandDark font-bold text-xl whitespace-nowrap">Atelier Sable</a>
+
+      <div class="hidden md:flex items-center gap-3 lg:gap-6">
+        <a href="index.html" class="text-slate-700 hover:text-brandAccent">Inicio</a>
+        <a href="catalog.html" class="text-slate-700 hover:text-brandAccent">Catálogo</a>
+      </div>
+
+      <form action="catalog.html" method="get" role="search" class="hidden md:flex flex-1 min-w-0 max-w-md items-center gap-2">
+        <label for="q" class="sr-only">Buscar</label>
+        <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
+        <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
+      </form>
+
+      <a href="cart.html" class="hidden md:inline-flex items-center gap-2 text-slate-700 hover:text-brandAccent">
+        <span>Carrito</span>
+        <span class="bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded-full">3<span class="sr-only"> productos en el carrito</span></span>
+      </a>
+
+      <details class="relative hidden md:block">
+        <summary class="flex cursor-pointer list-none items-center gap-2 text-slate-700">
+          <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center" aria-hidden="true">CM</span>
+          <span class="sr-only lg:not-sr-only">Hola, Camille</span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10">
+          <ul class="space-y-1">
+            <li><a href="cart.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Mi carrito (3)</a></li>
+            <li><a href="checkout.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Finalizar compra</a></li>
+            <li><a href="catalog.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Ver catálogo</a></li>
+            <li class="border-t border-stone-200 pt-2">
+              <span aria-disabled="true" class="block px-2 py-1 text-stone-500 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center md:hidden" aria-hidden="true">CM</span>
+      <details class="relative md:hidden">
+        <summary class="cursor-pointer list-none text-brandDark font-semibold">Menú</summary>
+        <div class="absolute right-0 mt-2 w-72 max-w-[calc(100vw-2rem)] bg-white border border-stone-200 rounded-md shadow-md p-4 z-10">
+          <ul class="space-y-3">
+            <li><a href="index.html" class="block text-slate-700 hover:text-brandAccent">Inicio</a></li>
+            <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Catálogo</a></li>
+            <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Carrito (3)</a></li>
+          </ul>
+          <form action="catalog.html" method="get" role="search" class="mt-4 flex items-center gap-2">
+            <label for="q-movil" class="sr-only">Buscar</label>
+            <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
+            <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
+          </form>
+          <section class="mt-4 border-t border-stone-200 pt-3" aria-label="Mi cuenta">
+            <h2 class="text-brandDark font-semibold">Mi cuenta</h2>
+            <ul class="mt-2 space-y-2">
+              <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Mi carrito (3)</a></li>
+              <li><a href="checkout.html" class="block text-slate-700 hover:text-brandAccent">Finalizar compra</a></li>
+              <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Ver catálogo</a></li>
+              <li class="border-t border-stone-200 pt-2">
+                <span aria-disabled="true" class="text-stone-500 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main class="max-w-7xl mx-auto px-4 py-10">
+    <h1 class="text-3xl text-brandDark font-bold">Finalizar compra</h1>
+
+    <nav class="mt-8" aria-label="Pasos del pago">
+      <ol class="flex items-center">
+        <li class="flex flex-1 items-center">
+          <a href="#paso-1" class="inline-flex shrink-0 items-center gap-2">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brandDark font-bold text-white">1</span>
+            <span class="hidden sm:inline text-sm font-medium text-brandDark">Datos personales</span>
+          </a>
+          <span class="h-px flex-1 bg-stone-300" aria-hidden="true"></span>
+        </li>
+        <li class="flex flex-1 items-center">
+          <a href="#paso-2" class="inline-flex shrink-0 items-center gap-2">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brandDark font-bold text-brandDark">2</span>
+            <span class="hidden sm:inline text-sm font-medium text-brandDark">Envío</span>
+          </a>
+          <span class="h-px flex-1 bg-stone-300" aria-hidden="true"></span>
+        </li>
+        <li>
+          <a href="#paso-3" class="inline-flex shrink-0 items-center gap-2">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brandDark font-bold text-brandDark">3</span>
+            <span class="hidden sm:inline text-sm font-medium text-brandDark">Pago</span>
+          </a>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
+      <form action="#" class="space-y-8 lg:col-span-2">
+        <fieldset id="paso-1" class="rounded-lg border border-stone-200 bg-white p-6">
+          <legend class="px-2 text-xl font-bold text-brandDark">Paso 1 · Datos personales</legend>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label for="nombre" class="mb-1 block font-medium text-brandDark">Nombre</label>
+              <input id="nombre" name="nombre" type="text" required autocomplete="given-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="apellidos" class="mb-1 block font-medium text-brandDark">Apellidos</label>
+              <input id="apellidos" name="apellidos" type="text" required autocomplete="family-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="correo" class="mb-1 block font-medium text-brandDark">Correo</label>
+              <input id="correo" name="correo" type="email" required autocomplete="email" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="telefono" class="mb-1 block font-medium text-brandDark">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" required pattern="[0-9 +]{9,15}" autocomplete="tel" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset id="paso-2" class="rounded-lg border border-stone-200 bg-white p-6">
+          <legend class="px-2 text-xl font-bold text-brandDark">Paso 2 · Dirección de envío</legend>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div class="sm:col-span-2">
+              <label for="direccion" class="mb-1 block font-medium text-brandDark">Dirección</label>
+              <input id="direccion" name="direccion" type="text" required autocomplete="street-address" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="ciudad" class="mb-1 block font-medium text-brandDark">Ciudad</label>
+              <input id="ciudad" name="ciudad" type="text" required autocomplete="address-level2" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="codigo-postal" class="mb-1 block font-medium text-brandDark">Código postal</label>
+              <input id="codigo-postal" name="codigo-postal" type="text" required pattern="[0-9]{5}" inputmode="numeric" autocomplete="postal-code" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="pais" class="mb-1 block font-medium text-brandDark">País</label>
+              <select id="pais" name="pais" autocomplete="country-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+                <option selected>Francia</option>
+                <option>España</option>
+                <option>Bélgica</option>
+                <option>México</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset id="paso-3" class="rounded-lg border border-stone-200 bg-white p-6">
+          <legend class="px-2 text-xl font-bold text-brandDark">Paso 3 · Pago con tarjeta</legend>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div class="sm:col-span-2">
+              <label for="titular" class="mb-1 block font-medium text-brandDark">Titular</label>
+              <input id="titular" name="titular" type="text" required autocomplete="cc-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="numero-tarjeta" class="mb-1 block font-medium text-brandDark">Número de tarjeta</label>
+              <input id="numero-tarjeta" name="numero-tarjeta" type="text" required inputmode="numeric" pattern="[0-9 ]{13,19}" autocomplete="cc-number" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="caducidad" class="mb-1 block font-medium text-brandDark">Caducidad</label>
+              <input id="caducidad" name="caducidad" type="text" required placeholder="MM/AA" pattern="(0[1-9]|1[0-2])/[0-9]{2}" autocomplete="cc-exp" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+            <div>
+              <label for="cvc" class="mb-1 block font-medium text-brandDark">CVC</label>
+              <input id="cvc" name="cvc" type="text" required inputmode="numeric" pattern="[0-9]{3,4}" autocomplete="cc-csc" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-stone-500">Prototipo educativo: no introduzcas datos reales.</p>
+          <button type="submit" class="mt-6 bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition">Pagar 343,80 €</button>
+        </fieldset>
+      </form>
+
+      <aside class="h-fit rounded-lg bg-white p-6 shadow-sm lg:sticky lg:top-6">
+        <h2 class="text-2xl font-bold text-brandDark">Resumen del pedido</h2>
+        <ul class="mt-6 divide-y divide-stone-200">
+          <li class="flex justify-between gap-4 py-4">
+            <div><h3 class="font-semibold text-brandDark">Abrigo largo de lana merino</h3><p class="mt-1 text-sm text-stone-500">Talla M · Cantidad: 1</p></div>
+            <p class="shrink-0 font-medium">189,00 €</p>
+          </li>
+          <li class="flex justify-between gap-4 py-4">
+            <div><h3 class="font-semibold text-brandDark">Camisa de lino blanca</h3><p class="mt-1 text-sm text-stone-500">Talla S · Cantidad: 2</p></div>
+            <p class="shrink-0 font-medium">119,80 €</p>
+          </li>
+          <li class="flex justify-between gap-4 py-4">
+            <div><h3 class="font-semibold text-brandDark">Pañuelo de seda estampado</h3><p class="mt-1 text-sm text-stone-500">Talla única · Cantidad: 1</p></div>
+            <p class="shrink-0 font-medium">35,00 €</p>
+          </li>
+        </ul>
+        <dl class="mt-4 space-y-3 border-t border-stone-200 pt-4">
+          <div class="flex justify-between gap-4"><dt>Subtotal</dt><dd>343,80 €</dd></div>
+          <div class="flex justify-between gap-4"><dt>IVA incluido (20 %)</dt><dd>57,30 €</dd></div>
+          <div class="flex justify-between gap-4"><dt>Envío</dt><dd>Gratis</dd></div>
+          <div class="flex justify-between gap-4 border-t border-stone-200 pt-3 text-lg font-bold text-brandDark"><dt>Total</dt><dd>343,80 €</dd></div>
+        </dl>
+        <a href="cart.html" class="mt-6 inline-block border border-brandDark text-brandDark px-4 py-2 rounded-md hover:bg-brandDark hover:text-white transition">Editar carrito</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="bg-brandDark text-white">
+    <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      <section>
+        <h2 class="font-bold text-lg">Atelier Sable</h2>
+        <p class="mt-3 text-stone-300">Ropa francesa hecha para durar.</p>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Categorías</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Calzado</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Camisas</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Pantalones</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Accesorios</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Abrigos</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Navegación</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="index.html" class="text-stone-300 hover:text-white">Inicio</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Catálogo</a></li>
+          <li><a href="cart.html" class="text-stone-300 hover:text-white">Carrito</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Contacto</h2>
+        <address class="mt-3 not-italic space-y-2 text-stone-300">
+          <p><a href="mailto:contacto@ateliersable.example" class="break-all hover:text-white">contacto@ateliersable.example</a></p>
+          <p>París, Francia</p>
+        </address>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Legal</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="#" class="text-stone-300 hover:text-white">Términos y condiciones</a></li>
+          <li><a href="#" class="text-stone-300 hover:text-white">Política de privacidad</a></li>
+          <li><a href="#" class="text-stone-300 hover:text-white">Sobre la marca</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="border-t border-slate-700">
+      <p class="max-w-7xl mx-auto px-4 py-4 text-sm text-stone-300">© 2026 Atelier Sable. Proyecto educativo.</p>
+    </div>
+  </footer>
+</body>
+</html>
