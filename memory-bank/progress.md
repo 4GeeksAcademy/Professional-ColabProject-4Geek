@@ -20,6 +20,7 @@
 7. Limpieza: quitar el archivo de prueba `hola` de `main` en un PR `chore`.
 
 ## Historial
+- 2027-01-01: `index.html` implementado en `feature/index` con hero, 12 tarjetas, navegación activa y JSON-LD de Organization + WebSite.
 - 2027-01-01: Isaac integró los componentes del PR #3 en el catálogo con 20 productos y filtros de demostración. Chrome pasó las pruebas de 320 a 1280 px. Schema.org validó los 20 elementos de `ItemList` sin errores ni advertencias.
 - 2027-01-01: ajustes de Isaac en PR #3 (tarjeta clicable completa, nombre accesible del menú de usuario, contraste del placeholder).
 - 2027-01-01: la protección de `main` pasa a 1 aprobación; PR #3 (componentes base) abierto.
