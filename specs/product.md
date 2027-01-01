@@ -23,7 +23,7 @@
    - **Izquierda:** imagen grande (`width="800" height="1000"`, `aspect-[4/5] object-cover rounded-lg`, sin `loading="lazy"`).
    - **Derecha:**
      - `h1` con el nombre.
-     - Referencia en `text-sm text-stone-400`.
+     - Referencia en `text-sm text-stone-500`.
      - Precio en `text-2xl font-bold text-brandDark`.
      - Selector de talla (componente) con las 5 tallas.
      - **Selector de cantidad** (componente): `<label for="cantidad">Cantidad</label>` + `<input id="cantidad" type="number" min="1" max="10" value="1">`.

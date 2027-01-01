@@ -38,7 +38,7 @@ Un `ListItem` por tarjeta, en el mismo orden que la cuadrícula (20 en total). L
 ```
 
 ## Edge cases
-1. **Filtros sin JS:** elegir una categoría o talla no cambia la cuadrícula. Se acepta así (ver `decisions.md`); debajo de la barra va una nota `text-sm text-stone-400`: "Filtros de demostración".
+1. **Filtros sin JS:** elegir una categoría o talla no cambia la cuadrícula. Se acepta así (ver `decisions.md`); debajo de la barra va una nota `text-sm text-stone-500`: "Filtros de demostración".
 2. **Móvil:** la barra de filtros pasa a una columna; las tallas hacen salto de línea (`flex-wrap`) sin desbordarse. **Tablet:** cuadrícula de 3 columnas.
 3. **"Limpiar filtros"** devuelve el `<select>` a "Todas" y desmarca la talla (comportamiento nativo de `reset`).
 4. **Llegar desde el buscador** (`catalog.html?q=abrigo`): la página se ve igual que sin búsqueda; la cuadrícula no se filtra (sin JS).

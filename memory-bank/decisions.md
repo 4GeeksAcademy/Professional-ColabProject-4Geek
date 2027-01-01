@@ -1,7 +1,31 @@
 # Decisions
 
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
-> **Última actualización:** 2026-12-25
+> **Última actualización:** 2027-01-01
+
+## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
+- **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA; el `<article>` lleva `h-full` para que todas las tarjetas de una fila tengan la misma altura (diferencias de hasta 48 px a 768 y 1024 px).
+- **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.
+- **Estado:** aceptada.
+
+## 2027-01-01: 1 aprobación para fusionar en `main`
+- **Decisión:** la protección de `main` pasa a exigir 1 aprobación por PR (sigue sin bypass). Se pide revisión a las dos personas activas y vale la primera.
+- **Motivo:** con 3 personas activas, 2 aprobaciones bloqueaban el trabajo cuando alguien no estaba disponible (riesgo ya anotado en la decisión del equipo de 3).
+- **Reemplaza:** "2 aprobaciones para fusionar en `main`" y la parte de aprobaciones de "Equipo activo de 3".
+- **Estado:** aceptada.
+
+## 2027-01-01: Colores con contraste AA (accesibilidad y PageSpeed)
+- **Decisión:** `brandAccent` pasa de amber-600 (`#d97706`, 3,2:1 sobre blanco) a amber-700 (`#b45309`, 5,0:1). El texto secundario pasa de `text-stone-400` (2,5:1) a `text-stone-500` (4,8:1). Se quitan los `aria-label` de elementos `span` (insignia del carrito y avatar móvil) y el icono de búsqueda se oculta a lectores de pantalla.
+- **Motivo:** la revisión del PR de componentes detectó textos por debajo de 4,5:1, que PageSpeed marca en Accesibilidad.
+- **Estado:** aceptada.
+
+## 2027-01-01: `checkout.html` pasa a Alberto
+- **Decisión:** Andry sigue ausente; Alberto construye `checkout.html` en `feature/checkout`. Las revisiones siguen entre los 3 activos.
+- **Estado:** aceptada.
+
+## 2027-01-01: Página de vista previa de componentes
+- **Decisión:** `components/preview.html` muestra navbar, footer y tarjeta (normal, oferta y nuevo) con el `<head>` de `DESIGN.md`. Sirve para revisar el PR de componentes y para las pruebas de compatibilidad; no es una de las 5 vistas ni se enlaza desde el sitio.
+- **Estado:** aceptada.
 
 ## 2026-12-25: `BRIEF.md` (README oficial de 4Geeks) como fuente de verdad
 - **Decisión:** el README oficial del proyecto se guarda en `BRIEF.md` y pasa a ser la fuente de verdad inmutable. El enunciado 09 queda como referencia secundaria.
@@ -23,7 +47,7 @@
 - **Decisión:** cada PR lo aprueban las otras 2 personas activas (Alberto, Isaac, Jesus); se mantienen 2 aprobaciones obligatorias sin bypass. `checkout.html` sigue asignado a Andry; si no vuelve, lo hace Alberto.
 - **Motivo:** Andry no responde. Con 3 personas, 2 aprobaciones equivalen a que revisen todos los demás.
 - **Riesgo:** si otra persona se ausenta, ningún PR se puede fusionar; en ese caso se valora bajar a 1 aprobación y se registra aquí.
-- **Estado:** aceptada.
+- **Estado:** aceptada; la parte de aprobaciones, reemplazada (2027-01-01: 1 aprobación).
 
 ## 2026-12-25: Mejoras propuestas por Isaac en la revisión del PR de contexto
 - **Decisión:** se aceptan, adaptadas al prototipo sin JS: buscador en la navbar (formulario que lleva a `catalog.html`), menú de usuario como sesión de demostración (solo enlaces a páginas que ya existen) y footer con categorías y enlaces legales (`href="#"`). Schema.org y PageSpeed ≥ 80 quedaban como opcionales; ahora son obligatorios (ver la decisión de arriba).
@@ -34,7 +58,7 @@
 ## 2026-12-18: 2 aprobaciones para fusionar en `main`
 - **Decisión:** la protección de `main` exige 2 aprobaciones por PR. Primera revisión según la rotación; segunda, el líder. Los PR del líder los aprueban 2 devs.
 - **Motivo:** más control de calidad y de coherencia visual; con 4 personas siempre hay 3 revisores posibles.
-- **Estado:** aceptada.
+- **Estado:** reemplazada (2027-01-01: 1 aprobación).
 
 ## 2026-12-18: Tailwind v3 por CDN (no v4)
 - **Decisión:** todas las páginas cargan `https://cdn.tailwindcss.com` (v3) con el bloque `tailwind.config` de `DESIGN.md`. Se quita el `<script>` de `@tailwindcss/browser@4` que trae la plantilla `html-hello`.

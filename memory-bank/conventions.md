@@ -4,7 +4,7 @@
 > **Última actualización:** 2026-12-25 · **Relacionado:** [AGENTS.md](../AGENTS.md), [DESIGN.md](../DESIGN.md)
 
 ## Ramas
-- Nunca trabajar en `main` (está protegida: requiere PR y **2 aprobaciones**; la del autor no cuenta).
+- Nunca trabajar en `main` (está protegida: requiere PR y **1 aprobación**; la del autor no cuenta).
 - Una rama por tarea: `feature/<tarea>` en minúsculas con guiones, sin espacios ni apóstrofes.
 - Crear la rama desde `main` actualizado: `git checkout main && git pull && git checkout -b feature/<tarea>`.
 - Antes de abrir o actualizar un PR: `git pull origin main` en tu rama.
@@ -18,7 +18,7 @@
 
 ## Pull Requests
 - Título = el commit principal. Descripción: qué contiene, checklist de la spec marcado, capturas a 375, 768 y 1280 px, y resultado del validador de Schema.org si aplica.
-- Cada PR necesita 2 aprobaciones (ver "Revisión cruzada" en `projectbrief.md`). Si subes cambios después de una aprobación, avisa a los revisores para que vuelvan a revisar.
+- Cada PR necesita 1 aprobación (ver "Revisión cruzada" en `projectbrief.md`). Si subes cambios después de una aprobación, avisa a los revisores para que vuelvan a revisar.
 - Los revisores comprueban: clases iguales a `DESIGN.md`, navbar y footer idénticos a `components/`, enlaces funcionando.
 - Indicar en el PR: "Asistido por IA; revisado y verificado por <nombre>."
 
