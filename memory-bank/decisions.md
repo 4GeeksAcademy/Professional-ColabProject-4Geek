@@ -3,6 +3,11 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2027-01-01
 
+## 2027-01-01: Ajustes de Isaac en la revisión de Inicio (PR #6)
+- **Decisión:** en las filas horizontales, cada tarjeta ocupa 1/1 (móvil), 1/2 (`sm`) o 1/4 (`lg`) del ancho, con `grid` en su contenedor. Se abandona la tarjeta "cortada a la mitad" de la spec original.
+- **Motivo:** con `w-64`, al navegar con Tab las tarjetas a medias recibían el foco con solo un 3-25 % visible, porque Chrome no desplaza un elemento que ya está parcialmente visible; y las tarjetas con precio de oferta quedaban 24 px más altas. Medido en Chrome headless: foco 100 % visible y alturas iguales en los 6 anchos probados.
+- **Estado:** aceptada.
+
 ## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
 - **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA; el `<article>` lleva `h-full` para que todas las tarjetas de una fila tengan la misma altura (diferencias de hasta 48 px a 768 y 1024 px).
 - **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.
