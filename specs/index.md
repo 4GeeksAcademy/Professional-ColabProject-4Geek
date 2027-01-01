@@ -23,7 +23,7 @@
 5. **Footer** (componente).
 
 ## Comportamiento de las filas horizontales
-- `flex gap-6 overflow-x-auto snap-x`; cada tarjeta va en `grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]`: 1 tarjeta completa en móvil, 2 desde `sm` y 4 desde `lg`.
+- `flex gap-6 overflow-x-auto snap-x pt-1 pb-4` (`pt-1` evita que se recorte el anillo de foco por arriba); cada tarjeta va en `grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]`: 1 tarjeta completa en móvil, 2 desde `sm` y 4 desde `lg`.
 - Así nunca queda una tarjeta a medias: al navegar con Tab, la tarjeta enfocada siempre se ve completa (Chrome no desplaza un elemento que ya está parcialmente visible). `grid` en el contenedor iguala la altura de las tarjetas de la fila.
 - El scroll horizontal ocurre **solo dentro de la fila**, nunca en la página.
 
