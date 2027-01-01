@@ -123,19 +123,19 @@
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
               <label for="nombre" class="mb-1 block font-medium text-brandDark">Nombre</label>
-              <input id="nombre" name="nombre" type="text" required autocomplete="given-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="nombre" type="text" required autocomplete="given-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="apellidos" class="mb-1 block font-medium text-brandDark">Apellidos</label>
-              <input id="apellidos" name="apellidos" type="text" required autocomplete="family-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="apellidos" type="text" required autocomplete="family-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="correo" class="mb-1 block font-medium text-brandDark">Correo</label>
-              <input id="correo" name="correo" type="email" required autocomplete="email" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="correo" type="email" required autocomplete="email" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="telefono" class="mb-1 block font-medium text-brandDark">Teléfono</label>
-              <input id="telefono" name="telefono" type="tel" required pattern="[0-9 +]{9,15}" autocomplete="tel" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="telefono" type="tel" required pattern="\+?(?:[0-9] ?){8,14}[0-9]" autocomplete="tel" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
           </div>
         </fieldset>
@@ -145,19 +145,19 @@
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div class="sm:col-span-2">
               <label for="direccion" class="mb-1 block font-medium text-brandDark">Dirección</label>
-              <input id="direccion" name="direccion" type="text" required autocomplete="street-address" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="direccion" type="text" required autocomplete="street-address" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="ciudad" class="mb-1 block font-medium text-brandDark">Ciudad</label>
-              <input id="ciudad" name="ciudad" type="text" required autocomplete="address-level2" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="ciudad" type="text" required autocomplete="address-level2" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="codigo-postal" class="mb-1 block font-medium text-brandDark">Código postal</label>
-              <input id="codigo-postal" name="codigo-postal" type="text" required pattern="[0-9]{5}" inputmode="numeric" autocomplete="postal-code" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="codigo-postal" type="text" required pattern="[0-9]{5}" inputmode="numeric" autocomplete="postal-code" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div class="sm:col-span-2">
               <label for="pais" class="mb-1 block font-medium text-brandDark">País</label>
-              <select id="pais" name="pais" autocomplete="country-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <select id="pais" autocomplete="country-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
                 <option selected>Francia</option>
                 <option>España</option>
                 <option>Bélgica</option>
@@ -172,19 +172,19 @@
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div class="sm:col-span-2">
               <label for="titular" class="mb-1 block font-medium text-brandDark">Titular</label>
-              <input id="titular" name="titular" type="text" required autocomplete="cc-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="titular" type="text" required autocomplete="cc-name" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div class="sm:col-span-2">
               <label for="numero-tarjeta" class="mb-1 block font-medium text-brandDark">Número de tarjeta</label>
-              <input id="numero-tarjeta" name="numero-tarjeta" type="text" required inputmode="numeric" pattern="[0-9 ]{13,19}" autocomplete="cc-number" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="numero-tarjeta" type="text" required inputmode="numeric" pattern="(?:[0-9] ?){12,18}[0-9]" autocomplete="cc-number" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="caducidad" class="mb-1 block font-medium text-brandDark">Caducidad</label>
-              <input id="caducidad" name="caducidad" type="text" required placeholder="MM/AA" pattern="(0[1-9]|1[0-2])/[0-9]{2}" autocomplete="cc-exp" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="caducidad" type="text" required placeholder="MM/AA" pattern="(0[1-9]|1[0-2])/[0-9]{2}" autocomplete="cc-exp" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
             <div>
               <label for="cvc" class="mb-1 block font-medium text-brandDark">CVC</label>
-              <input id="cvc" name="cvc" type="text" required inputmode="numeric" pattern="[0-9]{3,4}" autocomplete="cc-csc" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
+              <input id="cvc" type="text" required inputmode="numeric" pattern="[0-9]{3,4}" autocomplete="cc-csc" class="w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500 [&:user-invalid]:border-red-500">
             </div>
           </div>
           <p class="mt-4 text-sm text-stone-500">Prototipo educativo: no introduzcas datos reales.</p>

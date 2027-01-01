@@ -3,6 +3,11 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2027-01-01
 
+## 2027-01-01: Ajustes de Isaac en la revisión del checkout (PR #5)
+- **Decisión:** los 12 campos del formulario de pago no llevan `name`, para que al enviarlo (GET a `#`) la tarjeta y el CVC no queden en la URL ni en el historial. El teléfono exige 9-15 dígitos con `+` opcional y la tarjeta 13-19 dígitos con espacios simples opcionales.
+- **Motivo:** con los patrones anteriores se aceptaban una tarjeta de 13 espacios o un teléfono de nueve `+`; y el GET exponía los datos en la URL.
+- **Estado:** aceptada.
+
 ## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
 - **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA; el `<article>` lleva `h-full` para que todas las tarjetas de una fila tengan la misma altura (diferencias de hasta 48 px a 768 y 1024 px).
 - **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.

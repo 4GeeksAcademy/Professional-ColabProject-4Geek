@@ -20,7 +20,7 @@
    | Nombre | `text` | `required`, `autocomplete="given-name"` |
    | Apellidos | `text` | `required`, `autocomplete="family-name"` |
    | Correo | `email` | `required`, `autocomplete="email"` |
-   | Teléfono | `tel` | `required`, `pattern="[0-9 +]{9,15}"`, `autocomplete="tel"` |
+   | Teléfono | `tel` | `required`, `pattern="\+?(?:[0-9] ?){8,14}[0-9]"` (9-15 dígitos, `+` opcional al inicio), `autocomplete="tel"` |
 
    **Paso 2 · Dirección de envío** (`<fieldset id="paso-2">`)
    | Campo | Input | Validación nativa |
@@ -34,7 +34,7 @@
    | Campo | Input | Validación nativa |
    |---|---|---|
    | Titular | `text` | `required`, `autocomplete="cc-name"` |
-   | Número de tarjeta | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9 ]{13,19}"`, `autocomplete="cc-number"` |
+   | Número de tarjeta | `text` | `required`, `inputmode="numeric"`, `pattern="(?:[0-9] ?){12,18}[0-9]"` (13-19 dígitos, espacios simples opcionales), `autocomplete="cc-number"` |
    | Caducidad | `text` | `required`, `placeholder="MM/AA"`, `pattern="(0[1-9]|1[0-2])/[0-9]{2}"`, `autocomplete="cc-exp"` |
    | CVC | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9]{3,4}"`, `autocomplete="cc-csc"` |
 
@@ -45,7 +45,7 @@
 
 ## Edge cases
 1. **Campo vacío o con formato incorrecto:** el navegador bloquea el envío y muestra su mensaje nativo. Además, el campo lleva `[&:user-invalid]:border-red-500` (token de error de `DESIGN.md`), así que se marca en rojo solo después de que el usuario lo toca, no al cargar la página.
-2. **Envío correcto:** `action="#"` recarga la página. No hay página de confirmación; queda fuera de alcance.
+2. **Envío correcto:** `action="#"` recarga la página. No hay página de confirmación; queda fuera de alcance. Los campos del formulario de pago **no llevan `name`**, para que los datos (tarjeta, CVC) nunca se añadan a la URL.
 3. **Móvil:** el indicador de pasos muestra solo los números (las etiquetas se ocultan con `hidden sm:inline`). **Móvil y tablet:** el resumen del pedido pasa debajo del formulario; a partir de `lg`, al lado.
 
 ## Criterios de aceptación
