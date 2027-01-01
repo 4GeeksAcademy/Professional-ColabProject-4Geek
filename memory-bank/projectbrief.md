@@ -33,16 +33,16 @@ HTML semántico · Tailwind (responsive, sin otros frameworks) · layout y compo
 | Jesus (@jdavidquijada2006-cmd) | Dev | `feature/product-cart` | `product.html`, `cart.html` |
 | Andry (@AndrySosa) | Dev (ausente) | — | Sin asignación; `checkout.html` pasó a Alberto |
 
-## Revisión cruzada (2 aprobaciones por PR)
-Mientras Andry esté ausente, cada PR lo aprueban **las otras 2 personas activas**:
+## Revisión cruzada (1 aprobación por PR)
+Cada PR necesita la aprobación de **al menos 1** de las otras personas activas. Se pide revisión a las dos y vale la primera aprobación.
 
-| PR de | Lo aprueban |
+| PR de | Revisa (al menos 1) |
 |---|---|
-| Alberto | Isaac + Jesus |
-| Isaac | Alberto + Jesus |
-| Jesus | Alberto + Isaac |
+| Alberto | Isaac o Jesus |
+| Isaac | Alberto o Jesus |
+| Jesus | Alberto o Isaac |
 
-Si Andry vuelve, revisa también y cualquier par de aprobaciones vale. Alberto hace el merge de cada PR cuando tiene las 2 aprobaciones.
+Los componentes base (PR #3) conviene que los revisen los dos, porque todas las páginas los copian. Alberto hace el merge de cada PR cuando tiene la aprobación.
 
 ## Fuera de alcance
 - JavaScript, frameworks, backend, carrito funcional, filtros funcionales y pagos reales.

@@ -6,7 +6,7 @@
 ## Estado actual
 - Repo del equipo: `4GeeksAcademy/Professional-ColabProject-4Geek` (plantilla `html-hello`).
 - Contexto, `BRIEF.md` y specs fusionados en `main` (PR #2, 2026-12-31).
-- `main` está protegida: PR con 2 aprobaciones, sin bypass.
+- `main` está protegida: PR con 1 aprobación, sin bypass.
 - Equipo activo: Alberto, Isaac y Jesus. Andry ausente; `checkout.html` pasó a Alberto.
 
 ## Próximos pasos
@@ -19,6 +19,7 @@
 7. Limpieza: quitar el archivo de prueba `hola` de `main` en un PR `chore`.
 
 ## Historial
+- 2027-01-01: la protección de `main` pasa a 1 aprobación; PR #3 (componentes base) abierto.
 - 2027-01-01: PR #2 de contexto fusionado; `checkout.html` reasignado a Alberto.
 - 2026-12-25: README oficial guardado como `BRIEF.md`; specs alineadas (categorías, legales, cantidad, Schema.org, PageSpeed, SEO, tablet).
 - 2026-12-25: Andry ausente; revisión entre los 3 activos y checkout de respaldo para Alberto.
