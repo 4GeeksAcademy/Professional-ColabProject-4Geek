@@ -6,7 +6,7 @@
 ## Estado actual
 - Repo del equipo: `4GeeksAcademy/Professional-ColabProject-4Geek` (plantilla `html-hello`).
 - Contexto, `BRIEF.md` y specs fusionados en `main` (PR #2, 2026-12-31).
-- Navbar, pie y tarjetas compartidas disponibles en `main` (PR #3). Catálogo listo para revisión en `feature/catalog`.
+- Navbar, pie y tarjetas compartidas disponibles en `main` (PR #3). Catálogo (PR #4), checkout (PR #5) e inicio (PR #6) fusionados.
 - `main` está protegida: PR con 1 aprobación, sin bypass.
 - Equipo activo: Alberto, Isaac y Jesus. Andry ausente; `checkout.html` pasó a Alberto.
 
@@ -21,6 +21,7 @@
 
 ## Historial
 - 2027-01-01: `index.html` implementado en `feature/index` con hero, 12 tarjetas, navegación activa y JSON-LD de Organization + WebSite.
+- 2027-01-01: checkout.html implementado en `feature/checkout`; formulario de 3 pasos, resumen del carrito y autocomplete documentados en la spec.
 - 2027-01-01: Isaac integró los componentes del PR #3 en el catálogo con 20 productos y filtros de demostración. Chrome pasó las pruebas de 320 a 1280 px. Schema.org validó los 20 elementos de `ItemList` sin errores ni advertencias.
 - 2027-01-01: ajustes de Isaac en PR #3 (tarjeta clicable completa, nombre accesible del menú de usuario, contraste del placeholder).
 - 2027-01-01: la protección de `main` pasa a 1 aprobación; PR #3 (componentes base) abierto.

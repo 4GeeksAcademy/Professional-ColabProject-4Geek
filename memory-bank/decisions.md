@@ -8,6 +8,11 @@
 - **Motivo:** con `w-64`, al navegar con Tab las tarjetas a medias recibían el foco con solo un 3-25 % visible, porque Chrome no desplaza un elemento que ya está parcialmente visible; y las tarjetas con precio de oferta quedaban 24 px más altas. Medido en Chrome headless: foco 100 % visible y alturas iguales en los 6 anchos probados.
 - **Estado:** aceptada.
 
+## 2027-01-01: Ajustes de Isaac en la revisión del checkout (PR #5)
+- **Decisión:** los 12 campos del formulario de pago no llevan `name`, para que al enviarlo (GET a `#`) la tarjeta y el CVC no queden en la URL ni en el historial. El teléfono exige 9-15 dígitos con `+` opcional y la tarjeta 13-19 dígitos con espacios simples opcionales.
+- **Motivo:** con los patrones anteriores se aceptaban una tarjeta de 13 espacios o un teléfono de nueve `+`; y el GET exponía los datos en la URL.
+- **Estado:** aceptada.
+
 ## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
 - **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA; el `<article>` lleva `h-full` para que todas las tarjetas de una fila tengan la misma altura (diferencias de hasta 48 px a 768 y 1024 px).
 - **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.
