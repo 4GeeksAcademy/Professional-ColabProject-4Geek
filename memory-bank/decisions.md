@@ -4,7 +4,7 @@
 > **Última actualización:** 2027-01-01
 
 ## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
-- **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA.
+- **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA; el `<article>` lleva `h-full` para que todas las tarjetas de una fila tengan la misma altura (diferencias de hasta 48 px a 768 y 1024 px).
 - **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.
 - **Estado:** aceptada.
 

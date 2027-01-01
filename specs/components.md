@@ -73,7 +73,7 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 
 ## 3. Tarjeta de producto (`components/product-card.html`)
 
-**Estructura:** `<article>` con `bg-white rounded-lg shadow-sm hover:shadow-md transition p-4`, todo envuelto en `<a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">`: toda la tarjeta, incluido el relleno, es clicable.
+**Estructura:** `<article>` con `h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4`, todo envuelto en `<a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">`: toda la tarjeta, incluido el relleno, es clicable.
 
 | Slot | Tipo | Requerido | Contenido / regla |
 |---|---|---|---|
