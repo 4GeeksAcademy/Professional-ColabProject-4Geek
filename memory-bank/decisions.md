@@ -3,6 +3,11 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2027-01-01
 
+## 2027-01-01: Ajustes de Isaac en la revisión del PR #3
+- **Decisión:** el enlace envuelve toda la tarjeta (`<a>` fuera de `<article>`), así que todo es clicable; el menú de usuario mantiene el nombre accesible "Hola, Camille" en tablet (`sr-only lg:not-sr-only`); los placeholders usan `placeholder:text-stone-500` para contraste AA.
+- **Motivo:** pruebas de compatibilidad de Isaac con los 20 productos del catálogo.
+- **Estado:** aceptada.
+
 ## 2027-01-01: 1 aprobación para fusionar en `main`
 - **Decisión:** la protección de `main` pasa a exigir 1 aprobación por PR (sigue sin bypass). Se pide revisión a las dos personas activas y vale la primera.
 - **Motivo:** con 3 personas activas, 2 aprobaciones bloqueaban el trabajo cuando alguien no estaba disponible (riesgo ya anotado en la decisión del equipo de 3).

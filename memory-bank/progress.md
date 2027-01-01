@@ -19,6 +19,7 @@
 7. Limpieza: quitar el archivo de prueba `hola` de `main` en un PR `chore`.
 
 ## Historial
+- 2027-01-01: ajustes de Isaac en PR #3 (tarjeta clicable completa, nombre accesible del menú de usuario, contraste del placeholder).
 - 2027-01-01: la protección de `main` pasa a 1 aprobación; PR #3 (componentes base) abierto.
 - 2027-01-01: PR #2 de contexto fusionado; `checkout.html` reasignado a Alberto.
 - 2026-12-25: README oficial guardado como `BRIEF.md`; specs alineadas (categorías, legales, cantidad, Schema.org, PageSpeed, SEO, tablet).

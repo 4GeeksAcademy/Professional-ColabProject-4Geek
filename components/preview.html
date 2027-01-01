@@ -32,7 +32,7 @@
 
       <form action="catalog.html" method="get" role="search" class="hidden md:flex flex-1 min-w-0 max-w-md items-center gap-2">
         <label for="q" class="sr-only">Buscar</label>
-        <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+        <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
         <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
       </form>
 
@@ -44,7 +44,7 @@
       <details class="relative hidden md:block">
         <summary class="flex cursor-pointer list-none items-center gap-2 text-slate-700">
           <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center" aria-hidden="true">CM</span>
-          <span class="hidden lg:inline">Hola, Camille</span>
+          <span class="sr-only lg:not-sr-only">Hola, Camille</span>
           <span aria-hidden="true">▾</span>
         </summary>
         <div class="absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10">
@@ -70,7 +70,7 @@
           </ul>
           <form action="catalog.html" method="get" role="search" class="mt-4 flex items-center gap-2">
             <label for="q-movil" class="sr-only">Buscar</label>
-            <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+            <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
             <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
           </form>
           <section class="mt-4 border-t border-stone-200 pt-3" aria-label="Mi cuenta">
@@ -94,8 +94,8 @@
     <section class="mt-8" aria-labelledby="cards-title">
       <h2 id="cards-title" class="text-2xl text-brandDark font-bold">Tarjetas de producto</h2>
       <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
-          <a href="product.html" class="block">
+        <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+          <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
             <div class="relative">
               <img src="https://placehold.co/400x500" alt="Camisa de lino natural" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
             </div>
@@ -103,11 +103,11 @@
               <h3 class="text-brandDark font-semibold line-clamp-2">Camisa de lino natural</h3>
               <p class="mt-2 text-slate-700">49,90 €</p>
             </div>
-          </a>
-        </article>
+          </article>
+        </a>
 
-        <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
-          <a href="product.html" class="block">
+        <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+          <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
             <div class="relative">
               <img src="https://placehold.co/400x500" alt="Bolso de cuero color coñac" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
               <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Oferta</span>
@@ -117,11 +117,11 @@
               <p class="mt-2 text-stone-500"><s>89,90 €</s></p>
               <p class="text-brandAccent">69,90 €</p>
             </div>
-          </a>
-        </article>
+          </article>
+        </a>
 
-        <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
-          <a href="product.html" class="block">
+        <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+          <article class="bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
             <div class="relative">
               <img src="https://placehold.co/400x500" alt="Pantalón recto de algodón" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
               <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
@@ -130,8 +130,8 @@
               <h3 class="text-brandDark font-semibold line-clamp-2">Pantalón recto de algodón</h3>
               <p class="mt-2 text-slate-700">74,90 €</p>
             </div>
-          </a>
-        </article>
+          </article>
+        </a>
       </div>
     </section>
   </main>

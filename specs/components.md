@@ -22,7 +22,7 @@
 **Menú de usuario (sesión de demostración)**
 | Parte | Detalle |
 |---|---|
-| Disparador | `<summary>` con círculo `w-8 h-8 rounded-full bg-brandDark text-white text-sm` con las iniciales "CM" + texto "Hola, Camille" (`hidden lg:inline`) |
+| Disparador | `<summary>` con círculo `w-8 h-8 rounded-full bg-brandDark text-white text-sm` con las iniciales "CM" + texto "Hola, Camille" (`sr-only lg:not-sr-only`: oculto a la vista en tablet, pero siempre con nombre accesible) |
 | Panel | `absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10` |
 | Opciones | Mi carrito (3) → `cart.html` · Finalizar compra → `checkout.html` · Ver catálogo → `catalog.html` |
 | Cerrar sesión | Separador `border-t border-stone-200` + `<span aria-disabled="true" class="text-stone-500 cursor-not-allowed">Cerrar sesión</span>` con etiqueta pequeña "Demo" |
@@ -73,7 +73,7 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 
 ## 3. Tarjeta de producto (`components/product-card.html`)
 
-**Estructura:** `<article>` con `bg-white rounded-lg shadow-sm hover:shadow-md transition p-4`, todo envuelto en `<a href="product.html">`.
+**Estructura:** `<article>` con `bg-white rounded-lg shadow-sm hover:shadow-md transition p-4`, todo envuelto en `<a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">`: toda la tarjeta, incluido el relleno, es clicable.
 
 | Slot | Tipo | Requerido | Contenido / regla |
 |---|---|---|---|

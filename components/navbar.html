@@ -9,7 +9,7 @@
 
     <form action="catalog.html" method="get" role="search" class="hidden md:flex flex-1 min-w-0 max-w-md items-center gap-2">
       <label for="q" class="sr-only">Buscar</label>
-      <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+      <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
       <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
     </form>
 
@@ -21,7 +21,7 @@
     <details class="relative hidden md:block">
       <summary class="flex cursor-pointer list-none items-center gap-2 text-slate-700">
         <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center" aria-hidden="true">CM</span>
-        <span class="hidden lg:inline">Hola, Camille</span>
+        <span class="sr-only lg:not-sr-only">Hola, Camille</span>
         <span aria-hidden="true">▾</span>
       </summary>
       <div class="absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10">
@@ -47,7 +47,7 @@
         </ul>
         <form action="catalog.html" method="get" role="search" class="mt-4 flex items-center gap-2">
           <label for="q-movil" class="sr-only">Buscar</label>
-          <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+          <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
           <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
         </form>
         <section class="mt-4 border-t border-stone-200 pt-3" aria-label="Mi cuenta">

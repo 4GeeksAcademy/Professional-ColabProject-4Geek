@@ -64,7 +64,7 @@ Durante el desarrollo se usa Tailwind **v3** por CDN. No uses `@tailwindcss/brow
 | Botón secundario | `border border-brandDark text-brandDark px-4 py-2 rounded-md hover:bg-brandDark hover:text-white transition` |
 | Tarjeta de producto | `bg-white rounded-lg shadow-sm hover:shadow-md transition p-4` |
 | Etiqueta de oferta | `bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded` |
-| Campo de formulario | `w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent` |
+| Campo de formulario | `w-full border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500` |
 
 ## 4. Responsive
 - Móvil primero. Puntos de corte: `sm` (640 px), `md` (768 px, tablet), `lg` (1024 px, escritorio).
