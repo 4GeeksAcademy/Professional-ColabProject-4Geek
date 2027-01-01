@@ -23,7 +23,8 @@
 5. **Footer** (componente).
 
 ## Comportamiento de las filas horizontales
-- `flex gap-6 overflow-x-auto snap-x`, cada tarjeta `w-64 shrink-0 snap-start`.
+- `flex gap-6 overflow-x-auto snap-x pt-1 pb-4` (`pt-1` evita que se recorte el anillo de foco por arriba); cada tarjeta va en `grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]`: 1 tarjeta completa en móvil, 2 desde `sm` y 4 desde `lg`.
+- Así nunca queda una tarjeta a medias: al navegar con Tab, la tarjeta enfocada siempre se ve completa (Chrome no desplaza un elemento que ya está parcialmente visible). `grid` en el contenedor iguala la altura de las tarjetas de la fila.
 - El scroll horizontal ocurre **solo dentro de la fila**, nunca en la página.
 
 ## Schema.org (copiar en el `<head>`)
@@ -55,8 +56,8 @@
 
 ## Edge cases
 1. **Móvil (375 px):** el hero apila texto sobre imagen; los botones ocupan el ancho completo (`w-full sm:w-auto`).
-2. **Tablet (768 px):** el hero muestra texto e imagen lado a lado o apilados sin cortar el `h1`; las filas muestran unas 2,5 tarjetas.
-3. **Fila con más tarjetas que el ancho:** la última tarjeta visible se corta a la mitad para indicar que se puede desplazar.
+2. **Tablet (768 px):** el hero muestra texto e imagen lado a lado o apilados sin cortar el `h1`; las filas muestran 2 tarjetas completas.
+3. **Fila con más tarjetas que el ancho:** se muestran solo tarjetas completas; la barra de desplazamiento indica que hay más. Con Tab, cada tarjeta enfocada queda visible entera (probado a 320, 375, 640, 768, 1024 y 1280 px).
 
 ## Criterios de aceptación
 - [ ] Un solo `h1`; `title` y `meta description` de esta spec.

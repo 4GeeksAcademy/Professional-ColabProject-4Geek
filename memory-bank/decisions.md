@@ -3,6 +3,11 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2027-01-01
 
+## 2027-01-01: Ajustes de Isaac en la revisión de Inicio (PR #6)
+- **Decisión:** en las filas horizontales, cada tarjeta ocupa 1/1 (móvil), 1/2 (`sm`) o 1/4 (`lg`) del ancho, con `grid` en su contenedor. Se abandona la tarjeta "cortada a la mitad" de la spec original.
+- **Motivo:** con `w-64`, al navegar con Tab las tarjetas a medias recibían el foco con solo un 3-25 % visible, porque Chrome no desplaza un elemento que ya está parcialmente visible; y las tarjetas con precio de oferta quedaban 24 px más altas. Medido en Chrome headless: foco 100 % visible y alturas iguales en los 6 anchos probados.
+- **Estado:** aceptada.
+
 ## 2027-01-01: Ajustes de Isaac en la revisión del checkout (PR #5)
 - **Decisión:** los 12 campos del formulario de pago no llevan `name`, para que al enviarlo (GET a `#`) la tarjeta y el CVC no queden en la URL ni en el historial. El teléfono exige 9-15 dígitos con `+` opcional y la tarjeta 13-19 dígitos con espacios simples opcionales.
 - **Motivo:** con los patrones anteriores se aceptaban una tarjeta de 13 espacios o un teléfono de nueve `+`; y el GET exponía los datos en la URL.

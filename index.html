@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atelier Sable | Moda francesa</title>
+<meta name="description" content="Atelier Sable, moda francesa hecha para durar. Descubre los nuevos lanzamientos y los más vendidos de la colección de invierno.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brandDark: '#0f172a',
+          brandAccent: '#b45309',
+          brandBg: '#fafaf9'
+        }
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Atelier Sable",
+    "url": "https://4geeksacademy.github.io/Professional-ColabProject-4Geek/",
+    "email": "contacto@ateliersable.example",
+    "address": { "@type": "PostalAddress", "addressLocality": "París", "addressCountry": "FR" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Atelier Sable",
+    "url": "https://4geeksacademy.github.io/Professional-ColabProject-4Geek/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://4geeksacademy.github.io/Professional-ColabProject-4Geek/catalog.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+]
+</script>
+</head>
+<body class="bg-brandBg font-sans text-slate-700">
+  <header class="bg-white border-b border-stone-200">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3" aria-label="Navegación principal">
+      <a href="index.html" class="text-brandDark font-bold text-xl whitespace-nowrap">Atelier Sable</a>
+
+      <div class="hidden md:flex items-center gap-3 lg:gap-6">
+        <a href="index.html" aria-current="page" class="text-brandAccent font-semibold">Inicio</a>
+        <a href="catalog.html" class="text-slate-700 hover:text-brandAccent">Catálogo</a>
+      </div>
+
+      <form action="catalog.html" method="get" role="search" class="hidden md:flex flex-1 min-w-0 max-w-md items-center gap-2">
+        <label for="q" class="sr-only">Buscar</label>
+        <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
+        <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
+      </form>
+
+      <a href="cart.html" class="hidden md:inline-flex items-center gap-2 text-slate-700 hover:text-brandAccent">
+        <span>Carrito</span>
+        <span class="bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded-full">3<span class="sr-only"> productos en el carrito</span></span>
+      </a>
+
+      <details class="relative hidden md:block">
+        <summary class="flex cursor-pointer list-none items-center gap-2 text-slate-700">
+          <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center" aria-hidden="true">CM</span>
+          <span class="sr-only lg:not-sr-only">Hola, Camille</span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10">
+          <ul class="space-y-1">
+            <li><a href="cart.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Mi carrito (3)</a></li>
+            <li><a href="checkout.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Finalizar compra</a></li>
+            <li><a href="catalog.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Ver catálogo</a></li>
+            <li class="border-t border-stone-200 pt-2">
+              <span aria-disabled="true" class="block px-2 py-1 text-stone-500 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center md:hidden" aria-hidden="true">CM</span>
+      <details class="relative md:hidden">
+        <summary class="cursor-pointer list-none text-brandDark font-semibold">Menú</summary>
+        <div class="absolute right-0 mt-2 w-72 max-w-[calc(100vw-2rem)] bg-white border border-stone-200 rounded-md shadow-md p-4 z-10">
+          <ul class="space-y-3">
+            <li><a href="index.html" aria-current="page" class="block text-brandAccent font-semibold">Inicio</a></li>
+            <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Catálogo</a></li>
+            <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Carrito (3)</a></li>
+          </ul>
+          <form action="catalog.html" method="get" role="search" class="mt-4 flex items-center gap-2">
+            <label for="q-movil" class="sr-only">Buscar</label>
+            <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent placeholder:text-stone-500">
+            <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span><span aria-hidden="true">⌕</span></button>
+          </form>
+          <section class="mt-4 border-t border-stone-200 pt-3" aria-label="Mi cuenta">
+            <h2 class="text-brandDark font-semibold">Mi cuenta</h2>
+            <ul class="mt-2 space-y-2">
+              <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Mi carrito (3)</a></li>
+              <li><a href="checkout.html" class="block text-slate-700 hover:text-brandAccent">Finalizar compra</a></li>
+              <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Ver catálogo</a></li>
+              <li class="border-t border-stone-200 pt-2">
+                <span aria-disabled="true" class="text-stone-500 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main>
+    <section class="max-w-7xl mx-auto px-4 py-8 md:py-12" aria-labelledby="hero-title">
+      <div class="flex flex-col gap-8 lg:flex-row lg:items-center">
+        <div class="w-full lg:w-5/12">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brandAccent">Atelier Sable · Invierno</p>
+          <h1 id="hero-title" class="mt-3 text-4xl font-bold leading-tight tracking-tight text-brandDark sm:text-5xl">Colección Invierno 2026</h1>
+          <p class="mt-4 text-lg text-slate-700">Prendas francesas y tejidos cálidos para acompañarte toda la temporada.</p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a href="catalog.html" class="w-full bg-brandDark text-center text-white px-4 py-2 rounded-md hover:bg-slate-800 transition sm:w-auto">Ver catálogo</a>
+            <a href="#mas-vendidos" class="w-full text-center border border-brandDark text-brandDark px-4 py-2 rounded-md hover:bg-brandDark hover:text-white transition sm:w-auto">Más vendidos</a>
+          </div>
+        </div>
+        <div class="w-full lg:w-7/12">
+          <img src="https://placehold.co/1600x700" alt="Colección de invierno Atelier Sable" width="1600" height="700" fetchpriority="high" class="h-auto w-full rounded-lg object-cover">
+        </div>
+      </div>
+    </section>
+
+    <section id="nuevos" class="mx-auto max-w-7xl px-4 py-8" aria-labelledby="nuevos-title">
+      <h2 id="nuevos-title" class="text-2xl font-bold text-brandDark sm:text-3xl">Nuevos lanzamientos</h2>
+      <div class="mt-6 flex gap-6 overflow-x-auto snap-x pt-1 pb-4">
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Abrigo largo de lana merino" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Abrigo largo de lana merino</h3>
+                <p class="mt-2 text-slate-700">189,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Abrigo cruzado de lana gris" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Abrigo cruzado de lana gris</h3>
+                <p class="mt-2 text-slate-700">215,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Pantalón de lana antracita" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Pantalón de lana antracita</h3>
+                <p class="mt-2 text-slate-700">109,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Gabardina larga de algodón" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Gabardina larga de algodón</h3>
+                <p class="mt-2 text-slate-700">169,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Camisa de seda verde salvia" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Camisa de seda verde salvia</h3>
+                <p class="mt-2 text-slate-700">95,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Pantalón recto de pana" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Nuevo</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Pantalón recto de pana</h3>
+                <p class="mt-2 text-slate-700">85,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="mas-vendidos" class="mx-auto max-w-7xl px-4 py-8" aria-labelledby="vendidos-title">
+      <h2 id="vendidos-title" class="text-2xl font-bold text-brandDark sm:text-3xl">Más vendidos</h2>
+      <div class="mt-6 flex gap-6 overflow-x-auto snap-x pt-1 pb-4">
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Camisa de lino blanca" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Oferta</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Camisa de lino blanca</h3>
+                <p class="mt-2 text-stone-500"><s>79,90 €</s></p>
+                <p class="text-brandAccent">59,90 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Botines de piel negra" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Oferta</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Botines de piel negra</h3>
+                <p class="mt-2 text-stone-500"><s>175,00 €</s></p>
+                <p class="text-brandAccent">145,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Mocasines de ante" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+                <span class="absolute left-3 top-3 bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded">Oferta</span>
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Mocasines de ante</h3>
+                <p class="mt-2 text-stone-500"><s>129,90 €</s></p>
+                <p class="text-brandAccent">99,90 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Pañuelo de seda estampado" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Pañuelo de seda estampado</h3>
+                <p class="mt-2 text-slate-700">35,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Bolso de piel coñac" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Bolso de piel coñac</h3>
+                <p class="mt-2 text-slate-700">125,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="grid w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
+          <a href="product.html" class="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent">
+            <article class="h-full bg-white rounded-lg shadow-sm hover:shadow-md transition p-4">
+              <div class="relative">
+                <img src="https://placehold.co/400x500" alt="Pantalón de pinzas azul marino" width="400" height="500" loading="lazy" class="w-full aspect-[4/5] object-cover rounded-md">
+              </div>
+              <div class="mt-4">
+                <h3 class="text-brandDark font-semibold line-clamp-2">Pantalón de pinzas azul marino</h3>
+                <p class="mt-2 text-slate-700">89,00 €</p>
+              </div>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-brandDark text-white">
+    <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      <section>
+        <h2 class="font-bold text-lg">Atelier Sable</h2>
+        <p class="mt-3 text-stone-300">Ropa francesa hecha para durar.</p>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Categorías</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Calzado</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Camisas</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Pantalones</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Accesorios</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Abrigos</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Navegación</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="index.html" class="text-stone-300 hover:text-white">Inicio</a></li>
+          <li><a href="catalog.html" class="text-stone-300 hover:text-white">Catálogo</a></li>
+          <li><a href="cart.html" class="text-stone-300 hover:text-white">Carrito</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Contacto</h2>
+        <address class="mt-3 not-italic space-y-2 text-stone-300">
+          <p><a href="mailto:contacto@ateliersable.example" class="break-all hover:text-white">contacto@ateliersable.example</a></p>
+          <p>París, Francia</p>
+        </address>
+      </section>
+
+      <section>
+        <h2 class="font-semibold">Legal</h2>
+        <ul class="mt-3 space-y-2">
+          <li><a href="#" class="text-stone-300 hover:text-white">Términos y condiciones</a></li>
+          <li><a href="#" class="text-stone-300 hover:text-white">Política de privacidad</a></li>
+          <li><a href="#" class="text-stone-300 hover:text-white">Sobre la marca</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="border-t border-slate-700">
+      <p class="max-w-7xl mx-auto px-4 py-4 text-sm text-stone-300">© 2026 Atelier Sable. Proyecto educativo.</p>
+    </div>
+  </footer>
+</body>
+</html>
