@@ -1,0 +1,67 @@
+<header class="bg-white border-b border-stone-200">
+  <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3" aria-label="Navegación principal">
+    <a href="index.html" class="text-brandDark font-bold text-xl whitespace-nowrap">Atelier Sable</a>
+
+    <div class="hidden md:flex items-center gap-3 lg:gap-6">
+      <a href="index.html" class="text-slate-700 hover:text-brandAccent">Inicio</a>
+      <a href="catalog.html" class="text-slate-700 hover:text-brandAccent">Catálogo</a>
+    </div>
+
+    <form action="catalog.html" method="get" role="search" class="hidden md:flex flex-1 min-w-0 max-w-md items-center gap-2">
+      <label for="q" class="sr-only">Buscar</label>
+      <input id="q" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+      <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span>⌕</button>
+    </form>
+
+    <a href="cart.html" class="hidden md:inline-flex items-center gap-2 text-slate-700 hover:text-brandAccent">
+      <span>Carrito</span>
+      <span class="bg-brandAccent text-white text-xs font-semibold px-2 py-1 rounded-full" aria-label="3 productos en el carrito">3</span>
+    </a>
+
+    <details class="relative hidden md:block">
+      <summary class="flex cursor-pointer list-none items-center gap-2 text-slate-700">
+        <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center" aria-hidden="true">CM</span>
+        <span class="hidden lg:inline">Hola, Camille</span>
+        <span aria-hidden="true">▾</span>
+      </summary>
+      <div class="absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10">
+        <ul class="space-y-1">
+          <li><a href="cart.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Mi carrito (3)</a></li>
+          <li><a href="checkout.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Finalizar compra</a></li>
+          <li><a href="catalog.html" class="block rounded px-2 py-2 text-slate-700 hover:bg-brandBg">Ver catálogo</a></li>
+          <li class="border-t border-stone-200 pt-2">
+            <span aria-disabled="true" class="block px-2 py-1 text-stone-400 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+          </li>
+        </ul>
+      </div>
+    </details>
+
+    <span class="w-8 h-8 rounded-full bg-brandDark text-white text-sm inline-flex items-center justify-center md:hidden" aria-label="Camille Martin">CM</span>
+    <details class="relative md:hidden">
+      <summary class="cursor-pointer list-none text-brandDark font-semibold">Menú</summary>
+      <div class="absolute right-0 mt-2 w-72 max-w-[calc(100vw-2rem)] bg-white border border-stone-200 rounded-md shadow-md p-4 z-10">
+        <ul class="space-y-3">
+          <li><a href="index.html" class="block text-slate-700 hover:text-brandAccent">Inicio</a></li>
+          <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Catálogo</a></li>
+          <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Carrito (3)</a></li>
+        </ul>
+        <form action="catalog.html" method="get" role="search" class="mt-4 flex items-center gap-2">
+          <label for="q-movil" class="sr-only">Buscar</label>
+          <input id="q-movil" name="q" type="search" placeholder="Buscar prendas…" class="w-full min-w-0 border border-stone-200 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brandAccent">
+          <button type="submit" class="bg-brandDark text-white px-4 py-2 rounded-md hover:bg-slate-800 transition"><span class="sr-only">Buscar</span>⌕</button>
+        </form>
+        <section class="mt-4 border-t border-stone-200 pt-3" aria-label="Mi cuenta">
+          <h2 class="text-brandDark font-semibold">Mi cuenta</h2>
+          <ul class="mt-2 space-y-2">
+            <li><a href="cart.html" class="block text-slate-700 hover:text-brandAccent">Mi carrito (3)</a></li>
+            <li><a href="checkout.html" class="block text-slate-700 hover:text-brandAccent">Finalizar compra</a></li>
+            <li><a href="catalog.html" class="block text-slate-700 hover:text-brandAccent">Ver catálogo</a></li>
+            <li class="border-t border-stone-200 pt-2">
+              <span aria-disabled="true" class="text-stone-400 cursor-not-allowed">Cerrar sesión <small>Demo</small></span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </details>
+  </nav>
+</header>
