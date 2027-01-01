@@ -38,7 +38,7 @@
    | Caducidad | `text` | `required`, `placeholder="MM/AA"`, `pattern="(0[1-9]|1[0-2])/[0-9]{2}"` |
    | CVC | `text` | `required`, `inputmode="numeric"`, `pattern="[0-9]{3,4}"` |
 
-   Debajo, una nota en `text-sm text-stone-400`: "Prototipo educativo: no introduzcas datos reales." Al final, botón primario "Pagar 343,80 €" (`type="submit"`).
+   Debajo, una nota en `text-sm text-stone-500`: "Prototipo educativo: no introduzcas datos reales." Al final, botón primario "Pagar 343,80 €" (`type="submit"`).
 
 6. **Resumen del pedido:** los 3 productos del carrito (nombre, cantidad e importe) y los mismos totales que `cart.md`, más un enlace "Editar carrito" → `cart.html`.
 7. **Footer** (componente).

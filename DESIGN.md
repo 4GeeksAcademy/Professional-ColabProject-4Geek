@@ -22,7 +22,7 @@ Durante el desarrollo se usa Tailwind **v3** por CDN. No uses `@tailwindcss/brow
       extend: {
         colors: {
           brandDark: '#0f172a',   // slate-900
-          brandAccent: '#d97706', // amber-600
+          brandAccent: '#b45309', // amber-700 (contraste AA)
           brandBg: '#fafaf9'      // stone-50
         }
       }
@@ -76,7 +76,7 @@ Durante el desarrollo se usa Tailwind **v3** por CDN. No uses `@tailwindcss/brow
 - Landmarks: `header`, `nav`, `main`, `section`, `article`, `form`, `footer`.
 - Toda imagen lleva `alt`, `width` y `height` (evita saltos de diseño). Las que no se ven al cargar llevan `loading="lazy"`.
 - Enlaces con texto descriptivo (nada de "clic aquí"). Los botones de solo icono llevan texto `sr-only`.
-- Contraste: texto sobre `brandBg` o blanco en `slate-700` o más oscuro.
+- Contraste mínimo 4,5:1 (WCAG AA): texto de cuerpo en `slate-700`; texto secundario en `stone-500`, nunca `stone-400` o más claro. `brandAccent` (amber-700) cumple sobre blanco y con texto blanco encima.
 - Objetivo de PageSpeed Insights: ≥ 80 en las 4 categorías (ideal ≥ 90), medido en la URL pública.
 
 ## 6. Prompt de sistema para la IA (pegar al inicio de cada prompt)

@@ -3,6 +3,11 @@
 > **Resumen:** Registro de decisiones del proyecto. La más reciente primero.
 > **Última actualización:** 2027-01-01
 
+## 2027-01-01: Colores con contraste AA (accesibilidad y PageSpeed)
+- **Decisión:** `brandAccent` pasa de amber-600 (`#d97706`, 3,2:1 sobre blanco) a amber-700 (`#b45309`, 5,0:1). El texto secundario pasa de `text-stone-400` (2,5:1) a `text-stone-500` (4,8:1). Se quitan los `aria-label` de elementos `span` (insignia del carrito y avatar móvil) y el icono de búsqueda se oculta a lectores de pantalla.
+- **Motivo:** la revisión del PR de componentes detectó textos por debajo de 4,5:1, que PageSpeed marca en Accesibilidad.
+- **Estado:** aceptada.
+
 ## 2027-01-01: `checkout.html` pasa a Alberto
 - **Decisión:** Andry sigue ausente; Alberto construye `checkout.html` en `feature/checkout`. Las revisiones siguen entre los 3 activos.
 - **Estado:** aceptada.

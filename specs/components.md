@@ -25,7 +25,7 @@
 | Disparador | `<summary>` con círculo `w-8 h-8 rounded-full bg-brandDark text-white text-sm` con las iniciales "CM" + texto "Hola, Camille" (`hidden lg:inline`) |
 | Panel | `absolute right-0 mt-2 w-56 bg-white border border-stone-200 rounded-md shadow-md p-2 z-10` |
 | Opciones | Mi carrito (3) → `cart.html` · Finalizar compra → `checkout.html` · Ver catálogo → `catalog.html` |
-| Cerrar sesión | Separador `border-t border-stone-200` + `<span aria-disabled="true" class="text-stone-400 cursor-not-allowed">Cerrar sesión</span>` con etiqueta pequeña "Demo" |
+| Cerrar sesión | Separador `border-t border-stone-200` + `<span aria-disabled="true" class="text-stone-500 cursor-not-allowed">Cerrar sesión</span>` con etiqueta pequeña "Demo" |
 | Móvil | Dentro del menú "Menú", sección "Mi cuenta" con las mismas opciones |
 
 Escritorio, de izquierda a derecha:
@@ -81,7 +81,7 @@ Atelier Sable   Inicio  Catálogo   [Buscar prendas…]   Carrito (3)   (CM) Hol
 | Etiqueta | `<span>` | no | "Oferta" o "Nuevo" con la clase de etiqueta de `DESIGN.md` |
 | Nombre | `<h3>` | sí | `text-brandDark font-semibold`, máximo 2 líneas (`line-clamp-2`) |
 | Precio | `<p>` | sí | `49,90 €`, `text-slate-700` |
-| Precio anterior | `<p>` con `<s>` | solo si hay oferta | Tachado en `text-stone-400`, precio actual en `text-brandAccent` |
+| Precio anterior | `<p>` con `<s>` | solo si hay oferta | Tachado en `text-stone-500`, precio actual en `text-brandAccent` |
 
 **Variantes de estado**
 | Estado | Se ve |
